@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Application", "H
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Infrastructure", "Healthcare.Infrastructure\Healthcare.Infrastructure.csproj", "{51D51FB8-09D7-4038-85ED-30CED59B98F8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Domain", "Healthcare.Domain\Healthcare.Domain.csproj", "{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{51D51FB8-09D7-4038-85ED-30CED59B98F8}.Release|x64.Build.0 = Release|Any CPU
 		{51D51FB8-09D7-4038-85ED-30CED59B98F8}.Release|x86.ActiveCfg = Release|Any CPU
 		{51D51FB8-09D7-4038-85ED-30CED59B98F8}.Release|x86.Build.0 = Release|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Debug|x64.Build.0 = Debug|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Debug|x86.Build.0 = Debug|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Release|x64.ActiveCfg = Release|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Release|x64.Build.0 = Release|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Release|x86.ActiveCfg = Release|Any CPU
+		{9A0D1355-9EC4-48EC-82DD-1E919AC653FF}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
